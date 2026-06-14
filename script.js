@@ -9,9 +9,6 @@
     el.addEventListener('mouseleave', () => cursor.classList.remove('big'));
   });
 
-  
-
-  /* ── Scroll reveal ── */
   const observer = new IntersectionObserver(entries => {
     entries.forEach(e => {
       if (e.isIntersecting) {
@@ -21,8 +18,7 @@
     });
   }, { threshold: 0.15 });
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-  /* ── Counter animation ── */
+]
   const counters = document.querySelectorAll('.stat-num[data-target]');
   const counterObserver = new IntersectionObserver(entries => {
     entries.forEach(entry => {
@@ -46,12 +42,10 @@
   }, { threshold: 0.5 });
   counters.forEach(c => counterObserver.observe(c));
 
-  /* ── Light/dark toggle ── */
   document.getElementById('mode-toggle').addEventListener('click', () => {
     document.body.classList.toggle('light-mode');
   });
 
-  /* ── Parallax blobs ── */
   window.addEventListener('mousemove', e => {
     const { clientX: x, clientY: y } = e;
     const cx = window.innerWidth / 2, cy = window.innerHeight / 2;
