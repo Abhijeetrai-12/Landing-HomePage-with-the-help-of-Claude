@@ -45,7 +45,6 @@
   document.getElementById('mode-toggle').addEventListener('click', () => {
     document.body.classList.toggle('light-mode');
   });
-
   window.addEventListener('mousemove', e => {
     const { clientX: x, clientY: y } = e;
     const cx = window.innerWidth / 2, cy = window.innerHeight / 2;
