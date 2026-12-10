@@ -17,7 +17,6 @@
     });
   }, { threshold: 0.15 });
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-]
   const counters = document.querySelectorAll('.stat-num[data-target]');
   const counterObserver = new IntersectionObserver(entries => {
     entries.forEach(entry => {
